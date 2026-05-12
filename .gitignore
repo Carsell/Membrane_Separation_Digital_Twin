@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Data and model artifacts
+data/raw/*.csv
+!data/raw/synthetic_membrane_process_data.csv
+data/raw/*.parquet
+data/processed/*.csv
+!data/processed/model_ready_membrane_data.csv
+data/processed/*.parquet
+models/*.pkl
+!models/anomaly_detector.pkl
+models/*.joblib
+models/*.onnx
+reports/figures/*.png
+!reports/figures/anomaly_count_by_type.png
+!reports/figures/anomaly_timeline.png
+!reports/figures/tmp_and_flux_during_anomalies.png
+!reports/figures/permeability_decline_during_fouling_events.png
+reports/figures/*.jpg
+reports/figures/*.svg
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Environment files
+.env
+
+# OS and editor files
+.DS_Store
+.vscode/
+.idea/
